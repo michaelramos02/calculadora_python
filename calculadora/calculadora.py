@@ -1,21 +1,26 @@
-numero1 = float(input('Digite o número: '))
+continuar = 'S'
 
-numero2 = float(input('Digite o segundo número: '))
+while continuar != 'N':
+    numero1 = float(input('Digite o número: '))
 
-def calcular(a, b):
-    operacao = input('Digite o operador: ')
+    numero2 = float(input('Digite o segundo número: '))
+    operacao = input('Digite o operador: (+, -, *, /) ')
+
     if operacao == '+':
-     return a + b
+        print(numero1 + numero2)
     elif operacao == '-':
-        return a - b
+        print(numero1 - numero2)
     elif operacao == '*':
-        return a * b
+        print(numero1 * numero2)
     elif operacao == '/':
-        return a / b
+        print(numero1 / numero2)
     else:
         print('Operador invalido')
+    
+    continuar = input('Quer continuar? ').upper().strip()
 
-print(calcular(numero1, numero2))
+
+print('Fim do programa')
 
 
 
